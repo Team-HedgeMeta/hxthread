@@ -1,2 +1,2 @@
 # HxThread
-Helper library for thread assets loading on OpenFL/Lime.
+Helper library for assets loading using thread on OpenFL/Lime.
