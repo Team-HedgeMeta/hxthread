@@ -1,3 +1,0 @@
-package hxthread;
-
-class Thread{}
